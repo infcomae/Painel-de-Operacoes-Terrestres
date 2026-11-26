@@ -127,12 +127,12 @@ export const MissionModal: React.FC<MissionModalProps> = ({
       setMissao(initialMission.missao);
       setOperacao(initialMission.operacao);
       setAtividade(initialMission.atividade || '');
-      setLocal(initialMission.local);
-      setLat(String(initialMission.lat));
-      setLng(String(initialMission.lng));
+      setLocal(isClone ? '' : initialMission.local);
+      setLat(isClone ? '' : String(initialMission.lat));
+      setLng(isClone ? '' : String(initialMission.lng));
       setDataInicio(isClone ? '' : initialMission.dataInicio);
       setDataTermino(isClone ? '' : initialMission.dataTermino);
-      setStatus(initialMission.status);
+      setStatus(isClone ? '' : initialMission.status);
       setUnidadeExecutora(initialMission.unidadeExecutora);
       setAcao(initialMission.acao);
       setFracaoTropa(initialMission.fracaoTropa);
@@ -155,7 +155,7 @@ export const MissionModal: React.FC<MissionModalProps> = ({
       setQtdMilitares('');
       setIndenizacao('');
     }
-  }, [isOpen, initialMission]);
+  }, [isOpen, initialMission, isClone]);
 
   // Inicializa o mini-mapa seletor de coordenadas dentro do modal
   useEffect(() => {
@@ -456,7 +456,7 @@ export const MissionModal: React.FC<MissionModalProps> = ({
             </h2>
             <p className="text-xs text-[#94A39E] mt-0.5">
               {isClone
-                ? 'Dados pré-carregados da missão clonada. Preencha o período (data início e término) para confirmar o novo registro.'
+                ? 'Dados pré-carregados da missão clonada. Preencha o local, período (data início e término) e status para confirmar o novo registro.'
                 : 'Preencha os dados estruturados da missão. As coordenadas e sugestões são obtidas online em tempo real (OpenStreetMap) ou clicando no mapa.'}
             </p>
           </div>

@@ -298,7 +298,7 @@ export const HelpModal: React.FC<HelpModalProps> = ({
                       <span>Opção Rápida: Clonar Missão Existente</span>
                     </div>
                     <p className="text-[11px] text-[#A2B3AC] leading-relaxed">
-                      Para criar um novo lançamento reaproveitando os dados de uma missão já existente, clique no botão de clonar (<strong className="text-emerald-300">ícone de cópia</strong> localizado entre os botões de editar e excluir no card da missão). A janela de novo registro será aberta com todas as informações pré-preenchidas, mantendo apenas o período (<strong className="text-[#F1F5F3]">data de início e término em branco</strong>) para preenchimento das novas datas da operação.
+                      Para criar um novo lançamento reaproveitando os dados de uma missão já existente, clique no botão de clonar (<strong className="text-emerald-300">ícone de cópia</strong> localizado entre os botões de editar e excluir no card da missão). A janela de novo registro será aberta com os dados pré-preenchidos, mantendo <strong className="text-[#F1F5F3]">local, período (data de início e término) e status em branco</strong> para preenchimento das informações da nova missão.
                     </p>
                   </div>
                 </div>
