@@ -133,7 +133,7 @@ export const MissionModal: React.FC<MissionModalProps> = ({
       setDataInicio(isClone ? '' : initialMission.dataInicio);
       setDataTermino(isClone ? '' : initialMission.dataTermino);
       setStatus(isClone ? '' : initialMission.status);
-      setUnidadeExecutora(initialMission.unidadeExecutora);
+      setUnidadeExecutora(isClone ? '' : initialMission.unidadeExecutora);
       setAcao(initialMission.acao);
       setFracaoTropa(initialMission.fracaoTropa);
       setQtdMilitares(String(initialMission.qtdMilitares));
@@ -456,7 +456,7 @@ export const MissionModal: React.FC<MissionModalProps> = ({
             </h2>
             <p className="text-xs text-[#94A39E] mt-0.5">
               {isClone
-                ? 'Dados pré-carregados da missão clonada. Preencha o local, período (data início e término) e status para confirmar o novo registro.'
+                ? 'Dados pré-carregados da missão clonada. Preencha o local, período (data início e término), status e unidade executora para confirmar o novo registro.'
                 : 'Preencha os dados estruturados da missão. As coordenadas e sugestões são obtidas online em tempo real (OpenStreetMap) ou clicando no mapa.'}
             </p>
           </div>

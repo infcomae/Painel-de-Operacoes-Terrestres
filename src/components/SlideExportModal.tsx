@@ -933,8 +933,10 @@ export const SlideExportModal: React.FC<SlideExportModalProps> = ({
             ? dayOnly
             : truncateCanvasText(ctx, marker.label, availMarkerW);
       }
-      ctx.fillText(markerText, mx + 6, tlY + rulerH / 2);
+      ctx.textAlign = 'center';
+      ctx.fillText(markerText, mx + mw / 2, tlY + rulerH / 2);
     });
+    ctx.textAlign = 'left';
 
     // Linha divisória horizontal abaixo da régua
     ctx.strokeStyle = isDark ? '#24332C' : '#CBD5E1';
